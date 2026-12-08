@@ -2,7 +2,7 @@
 
 🎓 Diploma in Information Technology (IT) Student  
 🏫 Government Polytechnic Himmatnagar  
-💻 Interested in Programming and Android Development  
+💻 Interested in Programming and Software Development  
 
 ## Skills
 - Programming Basics
